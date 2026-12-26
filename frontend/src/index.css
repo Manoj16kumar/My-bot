@@ -1,0 +1,29 @@
+
+@import "tailwindcss";
+
+/* Global styles */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+}
+
+/* Remove default Vite restrictions */
+#root {
+  max-width: none;
+  text-align: left;
+  border: none;
+  display: block;
+}
